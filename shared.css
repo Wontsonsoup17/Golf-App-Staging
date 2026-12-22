@@ -2810,3 +2810,17 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--g
 .course-panel.open { opacity: 1; }
 .see-courses-btn .sc-chevron { display: inline-block; transition: transform 0.35s ease; }
 .see-courses-btn.open .sc-chevron { transform: rotate(180deg); }
+
+/* ==================== GPS YARDAGES (v212) ==================== */
+.gps-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; margin: 12px 0; text-align: center; }
+.gps-row { display: flex; align-items: flex-end; justify-content: center; }
+.gps-cell { flex: 1; }
+.gps-cell b { display: block; font-size: 28px; line-height: 1.1; color: var(--text); font-variant-numeric: tabular-nums; }
+.gps-cell.main b { font-size: 44px; color: var(--green-accent); }
+.gps-cell span { font-size: 12px; color: var(--text-dim); }
+.gps-msg { font-size: 14px; color: var(--text); padding: 6px 0; }
+.gps-on-btn { width: 100%; min-height: 44px; background: var(--green-glow); border: 1px solid rgba(201,162,75,0.4); border-radius: 10px; color: var(--green-accent); font-size: 15px; font-weight: 700; cursor: pointer; }
+.gps-foot { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; margin-top: 8px; font-size: 11px; color: var(--text-dim); }
+.gps-foot a { color: var(--text-dim); text-decoration: underline; }
+.gps-off-btn { background: none; border: none; color: var(--text-dim); font-size: 11px; text-decoration: underline; padding: 8px 4px; cursor: pointer; }
+.gps-weak { color: #f5a623; }

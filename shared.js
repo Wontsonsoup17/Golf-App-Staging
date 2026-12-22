@@ -1,7 +1,7 @@
 // ==================== AUTO-UPDATE CHECK ====================
 // Forces a hard reload when a new version is deployed so users always
 // get fresh files. The popup is handled separately via checkUpdatePopup.
-var APP_VERSION = '211';
+var APP_VERSION = '212';
 (function() {
   var storedVersion = localStorage.getItem('app_version');
   if (storedVersion && storedVersion !== APP_VERSION) {
@@ -194,17 +194,18 @@ const COURSES = [
   },
   {
     id: 'saxon-woods', name: 'Saxon Woods',
-    address: '315 Mamaroneck Rd, Scarsdale, NY', phone: '(914) 231-3461', par: 72,
+    address: '315 Mamaroneck Rd, Scarsdale, NY', phone: '(914) 231-3461', par: 71,
     link: 'https://golf.westchestergov.com/saxon-woods/saxon_course-layout/',
     overview: 'https://golf.westchestergov.com/wp-content/uploads/2022/01/saxon_layout1.jpg',
     tees: {
-      blue:  { label: 'Blue',  yards: 6300, rating: 71.4, slope: 126 },
-      white: { label: 'White', yards: 6038, rating: 69.5, slope: 122 },
-      gold:  { label: 'Gold',  yards: 5375, rating: 66.0, slope: 113 }
+      blue:  { label: 'Blue',  yards: 6175, rating: 71.4, slope: 126 },
+      white: { label: 'White', yards: 5906, rating: 69.5, slope: 122 },
+      gold:  { label: 'Gold',  yards: 5347, rating: 66.0, slope: 113 }
     },
     holes: [
       { num:1,  par:4, blue:315, white:300, gold:270, hcp:11, img:'https://golf.westchestergov.com/wp-content/uploads/2021/08/SaxonWoods_Hole-1.gif' },
-      { num:2,  par:4, blue:300, white:285, gold:260, hcp:9,  img:'https://golf.westchestergov.com/wp-content/uploads/2021/08/SaxonWoods_Hole-2.gif' },
+      // Hole 2 is a par 3 in summer; spring/fall it plays as a 300-yd par 4 (use a temp hole)
+      { num:2,  par:3, blue:175, white:171, gold:167, hcp:9,  img:'https://golf.westchestergov.com/wp-content/uploads/2021/08/SaxonWoods_Hole-2.gif' },
       { num:3,  par:5, blue:511, white:495, gold:450, hcp:3,  img:'https://golf.westchestergov.com/wp-content/uploads/2021/08/SaxonWoods_Hole-34.gif' },
       { num:4,  par:3, blue:168, white:155, gold:135, hcp:17, img:'https://golf.westchestergov.com/wp-content/uploads/2021/08/SaxonWoods_Hole-34.gif' },
       { num:5,  par:4, blue:390, white:375, gold:340, hcp:1,  img:'https://golf.westchestergov.com/wp-content/uploads/2021/08/SaxonWoods_Hole-5.gif' },
@@ -407,15 +408,15 @@ const COURSES = [
       { num:7,  par:4, blue:372, white:350, red:305, hcp:3,  img:'https://cdn.cybergolf.com/images/2019/Hole-7.jpg' },
       { num:8,  par:4, blue:279, white:267, red:258, hcp:17, img:'https://cdn.cybergolf.com/images/2019/Hole-8.jpg' },
       { num:9,  par:3, blue:123, white:108, red:93,  hcp:15, img:'https://cdn.cybergolf.com/images/2019/Hole-9.jpg' },
-      { num:10, par:5, blue:454, white:440, red:377, hcp:10, img:'https://cdn.cybergolf.com/images/2019/Hole-10.jpg' },
-      { num:11, par:4, blue:373, white:317, red:300, hcp:4,  img:'https://cdn.cybergolf.com/images/2019/Hole-11.jpg' },
-      { num:12, par:4, blue:312, white:300, red:286, hcp:16, img:'https://cdn.cybergolf.com/images/2019/Hole-12.jpg' },
-      { num:13, par:4, blue:320, white:300, red:290, hcp:8,  img:'https://cdn.cybergolf.com/images/2019/Hole-13.jpg' },
-      { num:14, par:4, blue:345, white:320, red:290, hcp:2,  img:'https://cdn.cybergolf.com/images/2019/Hole-14.jpg' },
-      { num:15, par:3, blue:228, white:218, red:208, hcp:12, img:'https://cdn.cybergolf.com/images/2019/Hole-15.jpg' },
-      { num:16, par:4, blue:398, white:385, red:332, hcp:6,  img:'https://cdn.cybergolf.com/images/2019/Hole-16.jpg' },
-      { num:17, par:3, blue:176, white:160, red:140, hcp:18, img:'https://cdn.cybergolf.com/images/2019/Hole-17.jpg' },
-      { num:18, par:4, blue:301, white:295, red:286, hcp:14, img:'https://cdn.cybergolf.com/images/2019/Hole-18.jpg' }
+      { num:10, par:4, blue:312, white:300, red:286, hcp:10, img:'https://cdn.cybergolf.com/images/2019/Hole-12.jpg' },
+      { num:11, par:4, blue:320, white:300, red:290, hcp:14,  img:'https://cdn.cybergolf.com/images/2019/Hole-13.jpg' },
+      { num:12, par:4, blue:345, white:320, red:290, hcp:2,  img:'https://cdn.cybergolf.com/images/2019/Hole-14.jpg' },
+      { num:13, par:3, blue:228, white:218, red:208, hcp:6, img:'https://cdn.cybergolf.com/images/2019/Hole-15.jpg' },
+      { num:14, par:4, blue:398, white:385, red:332, hcp:4,  img:'https://cdn.cybergolf.com/images/2019/Hole-16.jpg' },
+      { num:15, par:3, blue:176, white:160, red:140, hcp:8, img:'https://cdn.cybergolf.com/images/2019/Hole-17.jpg' },
+      { num:16, par:4, blue:301, white:295, red:286, hcp:18, img:'https://cdn.cybergolf.com/images/2019/Hole-18.jpg' },
+      { num:17, par:5, blue:454, white:440, red:377, hcp:16, img:'https://cdn.cybergolf.com/images/2019/Hole-10.jpg' },
+      { num:18, par:4, blue:373, white:317, red:300, hcp:12,  img:'https://cdn.cybergolf.com/images/2019/Hole-11.jpg' }
     ]
   },
   {

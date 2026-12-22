@@ -47,7 +47,7 @@
 })();
 </script>
 <script>
-(function(){var v='211';var k='app_v';var s=localStorage.getItem(k);if(s&&s!==v){localStorage.setItem(k,v);window.location.replace(window.location.pathname+'?_='+Date.now());return;}localStorage.setItem(k,v);})();
+(function(){var v='212';var k='app_v';var s=localStorage.getItem(k);if(s&&s!==v){localStorage.setItem(k,v);window.location.replace(window.location.pathname+'?_='+Date.now());return;}localStorage.setItem(k,v);})();
 </script>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -59,7 +59,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Live Round - Golf Tracker</title>
-<link rel="stylesheet" href="shared.css?v=211">
+<link rel="stylesheet" href="shared.css?v=212">
 <style>
 /* ===== SCRAMBLE MODE ===== */
 .scramble-lobby { padding: 0; }
@@ -135,9 +135,11 @@ body { display: flex; flex-direction: column; }
 <nav class="bottom-nav" id="bottomNav"></nav>
 <div class="sc-build-tag" style="text-align:center;font-size:9px;color:#333;padding:4px;opacity:0.5">v110</div>
 
-<script src="firebase-config.js?v=211"></script>
-<script src="shared.js?v=211"></script>
-<script src="firebase-sync.js?v=211"></script>
+<script src="firebase-config.js?v=212"></script>
+<script src="shared.js?v=212"></script>
+<script src="firebase-sync.js?v=212"></script>
+<script src="course-geo.js?v=212"></script>
+<script src="course-gps.js?v=212"></script>
 <script>
   // ==================== SCORE EFFECTS (emoji burst) ====================
   // Defined at script scope so both solo and group modes can access them
@@ -706,6 +708,8 @@ body { display: flex; flex-direction: column; }
           </div>
         </div>
       `;
+
+      html += gpsPanelHtml(course, currentHole);
 
       // Hole layout image
       if (hole.img) {
@@ -1423,6 +1427,7 @@ body { display: flex; flex-direction: column; }
       html += '<div class="scramble-hole-num">Hole ' + (myHoleIdx + 1) + ' &bull; Par ' + hole.par + '</div>';
       html += '<div class="scramble-hole-meta">' + (hole.yards || '—') + ' yds</div>';
       html += '</div>';
+      html += gpsPanelHtml(course, myHoleIdx);
 
       // My team score
       html += '<div class="team-score-section mine">';
@@ -1932,6 +1937,8 @@ body { display: flex; flex-direction: column; }
           </div>
         </div>
       `;
+
+      html += gpsPanelHtml(course, currentHole);
 
       // Hole layout image
       if (hole.img) {
